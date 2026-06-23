@@ -61,7 +61,7 @@ src
 ### Create Patient
 
 ```http
-POST :
+POST 
 http://localhost:8080/patient
 ```
 
