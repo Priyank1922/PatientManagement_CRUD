@@ -68,28 +68,28 @@ http://localhost:8080/patient
 ### Get All Patients
 
 ```http
-GET :
+GET 
 http://localhost:8080/patient
 ```
 
 ### Get Patient By ID
 
 ```http
-GET :
+GET 
 http://localhost:8080/patient/1
 ```
 
 ### Update Patient
 
 ```http
-PUT :
+PUT 
 http://localhost:8080/patient/2
 ```
 
 ### Delete Patient
 
 ```http
-DELETE :
+DELETE 
 http://localhost:8080/patient/3
 ```
 
